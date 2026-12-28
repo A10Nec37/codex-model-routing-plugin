@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-model-routing",
+  "version": "0.1.0",
+  "description": "Route Codex tasks to available subagent models and reasoning levels; coordinate task lists, delegation, monitoring, and independent review.",
+  "author": {
+    "name": "Richard Guo"
+  },
+  "keywords": [
+    "codex",
+    "model-routing",
+    "subagents",
+    "delegation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex Model Routing",
+        "shortDescription": "Route tasks and delegate work to subagents",
+        "longDescription": "Choose available subagent models and reasoning levels, create task lists, delegate independent work, and coordinate reviews and long-running task monitoring.",
+        "developerName": "Richard Guo",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Use Codex Model Routing to plan and delegate this multi-step task.",
+          "用 Codex Model Routing 制定任务清单并分配可并行的工作。"
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-MITNC-1.1"
+}
