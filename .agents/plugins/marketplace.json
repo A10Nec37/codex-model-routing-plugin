@@ -1,0 +1,20 @@
+{
+  "name": "richard-codex-tools",
+  "interface": {
+    "displayName": "Richard's Codex Tools"
+  },
+  "plugins": [
+    {
+      "name": "codex-model-routing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-model-routing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
